@@ -41,21 +41,22 @@ AI-Lab-Practicals/
 ├── Practical-11-Propositional-Logic-Inference/
 └── Practical-12-AI-Learning-Models/
 
-📚 Practicals
+## 📚 Practicals
 
-Practical No.| Practical Name| Status
-Practical 1| Simple Reflex Agent in a Toy Environment| ✅ Completed
-Practical 2| Breadth-First Search, Depth-First Search and Uniform-Cost Search| ✅ Completed
-Practical 3| A* Search for 8-Puzzle using Heuristics| ✅ Completed
-Practical 4| Minimax and Alpha-Beta Pruning for Tic-Tac-Toe| ✅ Completed
-Practical 5| Rule-Based Expert System| ✅ Completed
-Practical 6| Constraint Satisfaction Problem (N-Queens) using Backtracking| ✅ Completed
-Practical 7| Probabilistic Classifier using Naive Bayes| ✅ Completed
-Practical 8| Mini AI Application – Text Classification| ✅ Completed
-Practical 9| STRIPS Planning – Blocks World| ✅ Completed
-Practical 10| Value Iteration in a Grid World| ✅ Completed
-Practical 11| Logical Inference using Propositional Logic| ✅ Completed
-Practical 12| Implementation and Comparison of AI Learning Models| ✅ Completed
+| Practical No. | Practical Name | Status |
+| :--- | :--- | :---: |
+| Practical 1 | Simple Reflex Agent in a Toy Environment | ✅ Completed |
+| Practical 2 | Breadth-First Search, Depth-First Search and Uniform-Cost Search | ✅ Completed |
+| Practical 3 | A* Search for 8-Puzzle using Heuristics | ✅ Completed |
+| Practical 4 | Minimax and Alpha-Beta Pruning for Tic-Tac-Toe | ✅ Completed |
+| Practical 5 | Rule-Based Expert System | ✅ Completed |
+| Practical 6 | Constraint Satisfaction Problem (N-Queens) using Backtracking | ✅ Completed |
+| Practical 7 | Probabilistic Classifier using Naive Bayes | ✅ Completed |
+| Practical 8 | Mini AI Application – Text Classification | ✅ Completed |
+| Practical 9 | STRIPS Planning – Blocks World | ✅ Completed |
+| Practical 10 | Value Iteration in a Grid World | ✅ Completed |
+| Practical 11 | Logical Inference using Propositional Logic | ✅ Completed |
+| Practical 12 | Implementation and Comparison of AI Learning Models | ✅ Completed |
 
 📖 Repository Features
 
